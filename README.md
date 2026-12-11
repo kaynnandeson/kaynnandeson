@@ -11,8 +11,6 @@
 
 > "Transformando ideias em interfaces incríveis!"
 
-![Kn Dev](https://github-readme-stats.vercel.app/api?username=kaynnandeson&show_icons=true&theme=radical)
-
 ### Tecnologias que utilizo 🧑‍💻🤖:
 <div style="display: inline_block"><br>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" align="center" alt="HTML5">
@@ -24,7 +22,5 @@
   <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" align="center" alt="Next.js">
 
 </div><br>
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kaynnandeson&layout=compact)
 
 #### 💡 "Conhecimento gera prosperidade." — Autor desconhecido
